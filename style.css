@@ -1,0 +1,40 @@
+body {
+  min-height: 100vh;
+  background: #f4f6f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', sans-serif;
+}
+
+.auth-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.auth-card h3 {
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.btn-main {
+  background: #198754;
+  border: none;
+  padding: 12px;
+  font-weight: 600;
+}
+
+.btn-main:hover {
+  background: #146c43;
+}
+
+.link {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+}
